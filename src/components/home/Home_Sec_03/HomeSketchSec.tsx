@@ -3,26 +3,24 @@ import React from "react";
 type Props = {};
 
 const HomeSketchSec = (props: Props) => {
-  const cards = [
+ const cards = [
     {
       step: "01",
-      title: "Take Out",
-      description:
-        "Remove the chilled DoBa batter pack from your refrigerator before use.",
+      title: "Wash The Pack",
+      description: "Wash the pack before you use the batter.",
       img: "/img/steps/d-step-01.png",
     },
     {
       step: "02",
-      title: "Bring to Room Temperature",
-      description:
-        "Allow the batter to rest for 15–20 minutes. Do not heat or microwave it.",
+      title: "Keep In Cool",
+      description: "Store under refrigeration between 0°C to 5°C to maintain freshness.",
       img: "/img/steps/d-step-02.png",
     },
     {
       step: "03",
-      title: "Cut Open",
+      title: "Bring to Room Temperature",
       description:
-        "Open the pouch carefully using scissors or tear along the marked edge.",
+        "Allow the batter to rest for 15–20 minutes. Do not heat or microwave it.",
       img: "/img/steps/d-step-03.png",
     },
     {
@@ -49,14 +47,14 @@ const HomeSketchSec = (props: Props) => {
   ];
 
   return (
-    <section className="py-14">
+    <section className="py-14" id="how">
       {/* Heading */}
         <div className="max-w-3xl">
           <span className="text-sm font-semibold uppercase tracking-[0.3em] text-primary">
             HOW TO USE
           </span>
 
-          <h2 className="mt-4 text-4xl font-bold">
+          <h2 className="mt-4 text-4xl font-bold font-primary ">
             Preparing the Perfect Idly & Dosa
           </h2>
 
@@ -68,7 +66,7 @@ const HomeSketchSec = (props: Props) => {
         </div>
 
         {/* Steps */}
-        <div className="mt-20 grid grid-cols-1 gap-y-20 gap-x-10 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-20 grid grid-cols-1 sm:gap-y-20 gap-y-10 gap-x-10 sm:grid-cols-2 lg:grid-cols-3">
           {cards.map((step) => (
             <div
               key={step.title}
@@ -80,7 +78,7 @@ const HomeSketchSec = (props: Props) => {
                 className="h-44 object-contain"
               />
 
-              <h3 className="mt-8 text-xl font-semibold">{step.title}</h3>
+              <h3 className="md:mt-8 mt-1 text-xl font-semibold">{step.title}</h3>
 
               <p className="mt-3 max-w-xs leading-7 text-muted-foreground">
                 {step.description}

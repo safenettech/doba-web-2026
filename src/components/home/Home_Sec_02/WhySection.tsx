@@ -18,12 +18,12 @@ const features = [
 const WhySection = () => {
   return (
     // Section 2: Why DoBa feature cards
-    <section className="">
+    <section className="" id="why">
         <div className="mb-10 max-w-2xl">
           <p className="text-sm font-semibold uppercase tracking-[0.24em] text-orange-600">
             Why DoBa
           </p>
-          <h2 className="mt-4 text-3xl font-semibold tracking-tight text-slate-950 sm:text-4xl">
+          <h2 className="mt-4 text-3xl font-semibold font-primary tracking-tight text-slate-950 sm:text-4xl">
             Built for quality, ready for every kitchen.
           </h2>
           <p className="mt-3 max-w-xl text-base leading-8 text-slate-600">

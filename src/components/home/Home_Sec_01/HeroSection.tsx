@@ -4,7 +4,7 @@ import React from "react";
 const HeroSection = () => {
   return (
     // Section 1: Hero hero section with product focus and search input
-  <section>
+  <section  >
       <div className="relative flex items-center overflow-hidden bg-[radial-gradient(circle_at_top,_rgba(255,155,0,0.24),transparent_40%),linear-gradient(180deg,#ff7a18_0%,#f06c00_100%)]">
       <div className="absolute inset-x-0 top-0 h-32 bg-white/10 blur-3xl" />
       <div className="mx-auto max-w-7xl px-6 py-16 sm:px-8 lg:px-10 lg:py-20">
@@ -13,7 +13,7 @@ const HeroSection = () => {
             <p className="inline-flex rounded-full bg-white/15 px-4 py-1.5 text-sm font-semibold uppercase tracking-[0.22em] text-white/90">
               Fresh batter, authentic taste
             </p>
-            <h1 className="mt-6 text-5xl font-primary font-semibold tracking-tight sm:text-4xl">
+            <h1 className="mt-6 text-5xl font-primary font-semibold tracking-tight sm:text-6xl">
               Fresh organic dosa & idly batter made with care.
             </h1>
             <p className="mt-4 max-w-xl text-base leading-8 text-white/90">
@@ -84,9 +84,9 @@ const HeroSection = () => {
     {/*  */}
       <Image 
       alt="wave"
-      src={'/img/wave_2.svg'}
+      src={'/img/wave02.svg'}
       width={100}
-      height={100}
+      height={80}
       className="w-full"
       />
   </section>
